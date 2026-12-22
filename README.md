@@ -17,7 +17,7 @@ Left iceberg: Unix/Node.js with a clean boundary at `fread/libc` — the semanti
 
 ## The Series
 
-One hundred and twenty-six posts, one coherent framework applied at every layer from printing presses to parking cars.
+One hundred and twenty-seven posts, one coherent framework applied at every layer from printing presses to parking cars.
 
 Posts are drip-fed one per day via GitHub Pages. If you cannot wait — the `_posts/` folder in this repo contains everything. No spoiler warnings. The series is a git repo, not a Netflix show. The external resolver is right there in the URL bar.
 
@@ -149,6 +149,7 @@ Posts are drip-fed one per day via GitHub Pages. If you cannot wait — the `_po
 | 124 | [Start on Page 15: Whitespace Only Counts Inside a Fence](https://rinie.github.io/2026/11/12/start-on-page-15/) | Nov 12 | The printer test from the UTF-8 post, applied to source. XML namespaces, indentation blocks and multi-line strings send a reader back to page 1. Whitespace should mean something only inside a visible fence, and even there each line should carry its own quotes, the way C joins adjacent string literals. |
 | 125 | [Finding Got Cheap. Fixing Didn't.](https://rinie.github.io/2026/12/12/finding-got-cheap-fixing-didnt/) | Dec 12 | Hodges says move fast and break things has aged badly because agents find bugs faster than people. Glasswing's own numbers say the same: finding is cheap, verifying and patching is the bottleneck. A bug report is a Def-Push on a maintainer with fixed hours, and the 72-hour gate is the consumer's pull. Post 50 argued smooth beats fast; this is that argument from the security side. |
 | 126 | [Objects Need a Collector. Pages Don't.](https://rinie.github.io/2026/12/21/objects-need-a-collector-pages-dont/) | Dec 21 | Bun's AOT compiler cuts memory by dropping the JIT, not the collector, and Microsoft's Rust choice for the Copilot runtime followed who was nearby, not C# speed. What is left is the object graph: a collector has to trace it, a page can be freed whole. .NET's own fast paths (Span, ArrayPool, structs) are pages. Vendor figures, flagged as such. |
+| 127 | [Folders Are Files. Labels Shouldn't Be.](https://rinie.github.io/2026/12/22/folders-are-files-labels-should-not-be/) | Dec 22 | Gmail stops fetching other accounts, so 26 years of mail moves to an archive of its own. Thunderbird's one folder, one mbox becomes one folder, twenty mboxes: bytes partitioned by time, labels as an append-only log, a disposable index, a JMAP client on top. A 60-day hot window covers Gmail's 30-day Trash purge, and backups copy what is still changing. |
 
 Posts publish one per day via Jekyll's scheduled publishing. GitHub Pages publishes each post automatically when its date arrives at midnight UTC (02:00 Netherlands time), triggered by a daily GitHub Actions workflow.
 

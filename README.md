@@ -17,7 +17,7 @@ Left iceberg: Unix/Node.js with a clean boundary at `fread/libc` — the semanti
 
 ## The Series
 
-One hundred and thirty-one posts, one coherent framework applied at every layer from printing presses to parking cars.
+One hundred and thirty-two posts, one coherent framework applied at every layer from printing presses to parking cars.
 
 Posts are drip-fed one per day via GitHub Pages. If you cannot wait — the `_posts/` folder in this repo contains everything. No spoiler warnings. The series is a git repo, not a Netflix show. The external resolver is right there in the URL bar.
 
@@ -154,6 +154,7 @@ Posts are drip-fed one per day via GitHub Pages. If you cannot wait — the `_po
 | 129 | [Source Code Will Stay](https://rinie.github.io/2026/12/24/source-code-will-stay/) | Dec 24 | Hodges expects agents to produce executables with no source code. That takes away the diff that shows what changed, the changelog you can check against it, and the way back to the latest working version without losing every later fix. Lines and diffs are the dumb wire between whoever writes and whatever runs. |
 | 130 | [The Character Set Wrote the Grammar: Why ; Ends, _ Joins and { } Came Last](https://rinie.github.io/2026/12/30/the-character-set-wrote-the-grammar/) | Dec 30 | Each punctuation mark got its job from what it could be confused with. The period was a decimal point, so ALGOL took the semicolon; the hyphen was minus, so names got the underscore once ASCII-1967 made one. Braces came last and stayed unsafe under ISO 646 for years. Bourne shell's fi and esac, and CMD's whole-block parsing, are what you get when a closer can't be read on its own. |
 | 131 | [Don't Port the Knot: COBOL to One Big Java Is Still One Big Program](https://rinie.github.io/2027/01/02/dont-port-the-knot/) | Jan 2 | A phone outruns a 2004 database workstation, so old batch jobs are rarely a speed problem. Agents make the rewrite cheap and leave the proof: one COBOL to Java project spent 70 to 80 percent of its time on testing. Port it ugly and identical first, then find the seams decades later and split queries, rules, UI and plumbing, each with its own test. |
+| 132 | [A Seam Needs a Fuse: One Router Grounded a Country](https://rinie.github.io/2027/01/03/a-seam-needs-a-fuse/) | Jan 3 | A router swap at a small radio site in Arkansas ended in a nationwide ground stop. The box bridged the old circuit network and the new packet network, with a multicast feature on that nobody needed there. A backup answers what happens when a line fails; a fuse answers what happens when it goes mad. Rate the seam, not the building. |
 
 Posts publish one per day via Jekyll's scheduled publishing. GitHub Pages publishes each post automatically when its date arrives at midnight UTC (02:00 Netherlands time), triggered by a daily GitHub Actions workflow.
 

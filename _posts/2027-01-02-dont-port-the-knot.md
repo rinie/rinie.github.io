@@ -106,7 +106,7 @@ And it's where the split earns its keep afterwards. With four layers you can cha
 
 ## Where There Is No Answer Key
 
-Batch is the friendly case: last night's output tells you whether you got it right. Air traffic control is not. It runs live against deadlines, it can't be stopped for a cutover, and much of the work is hardware. The FAA's plan lists 27,625 radios and 612 radars. You can replay recorded traffic through new software, but the recordings mostly hold ordinary days, and the system is there for the other ones.
+Batch is the friendly case: last night's output tells you whether you got it right. Air traffic control is not. It runs live against deadlines, nobody can plan to stop it for a cutover, and much of the work is hardware. The FAA's plan lists 27,625 radios and 612 radars. You can replay recorded traffic through new software, but the recordings mostly hold ordinary days, and the system is there for the other ones. Splitting the layers still helps there, as long as a fault can't cross from one to the next: [A Seam Needs a Fuse](https://rinie.github.io/2027/01/03/a-seam-needs-a-fuse/) is about the router swap that did stop it, unplanned, in November.
 
 So the question to ask of an old system isn't how old it is or how many lines it has. Ask how you would know that the new one is right. If the answer is a file you can compare, start. If it isn't, build that first.
 

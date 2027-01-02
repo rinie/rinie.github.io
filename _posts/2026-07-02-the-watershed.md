@@ -4,7 +4,7 @@ title: "The Watershed: From Mac OS to iOS to Android, and the Linux Thread Runni
 date: 2026-07-02
 tags: [gutenberg-semantic, linux, macos, ios, android, moores-law, watershed, duckdb]
 level: general
-description: "The watershed moment was never about which operating system was best. It was about commodity catching up. The 386 made ugly Intel viable. OS X put Unix underneath the Mac. The 2007 iPhone was the Doom moment — your phone fast enough to run Unix. By 2024 your phone runs analytical queries faster than a 2004 research cluster. The Linux thread runs through all of it."
+description: "The watershed moment was never about which operating system was best. It was about commodity catching up. The 386 made ugly Intel viable. OS X put Unix underneath the Mac. The 2007 iPhone was the Doom moment — your phone fast enough to run Unix. By 2024 your phone runs analytical queries faster than a 2004 research workstation. The Linux thread runs through all of it."
 ---
 
 A watershed is where the water decides which way to flow. The technology watershed was never the moment the best system won. It was the moment commodity caught up — when the platform that could be built cheaply and replicated everywhere crossed the threshold where it was good enough, and everything above the waterline followed for free.
@@ -91,11 +91,11 @@ Apple kept the premium market. The iPhone is still the better experience for the
 
 In December 2024, the DuckDB team published a benchmark: can a modern smartphone run TPC-H SF100 — a standard analytical database workload on 100GB of data — and complete it faster than state-of-the-art research systems on big iron machines twenty years ago?
 
-The answer was yes.
+The answer was yes, for one of the two phones they tried. The system to beat was a 2004 research prototype, MonetDB/X100, on a single Itanium2 workstation with 12GB of memory: 408 seconds.
 
-An iPhone 16 Pro completed the benchmark in 615 seconds at room temperature. Put in a box of dry ice to prevent thermal throttling — the battery died from the cold — it completed in 478 seconds. A Samsung Galaxy S24 Ultra, with its vapor chamber cooling and 12GB RAM, running DuckDB compiled from source in Termux on Android, completed it in under 400 seconds. Faster than the 2004 research cluster that introduced vectorised query processing.
+An iPhone 16 Pro completed the benchmark in 615 seconds at room temperature. Put in a box of dry ice to prevent thermal throttling, it completed in 478 seconds, still short of the mark, and was then too cold to boot. A Samsung Galaxy S24 Ultra, with its vapor chamber cooling and 12GB RAM, running DuckDB compiled from source in Termux on Android, completed it in 235 seconds. Faster than the 2004 prototype that introduced vectorised query processing.
 
-The SQL is unchanged. The query that ran on racks in a data centre in 2004 runs in your pocket in 2024. The semantic layer — the query, the schema, the analytical intent — travelled untouched across twenty years of Gutenberg improvement. The waterline held.
+The SQL is unchanged. The query that ran on a high-end workstation in 2004 runs in your pocket in 2024. The semantic layer — the query, the schema, the analytical intent — travelled untouched across twenty years of Gutenberg improvement. The waterline held.
 
 This is Moore's Law as an architectural principle demonstrated on a smartphone with optional dry ice. The phone is the new workstation. The workstation is the new cluster. The cluster is the new mainframe. Each transition: the semantic layer preserved, the Gutenberg layer replaced with something faster, cheaper, and more widely distributed.
 

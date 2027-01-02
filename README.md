@@ -17,7 +17,7 @@ Left iceberg: Unix/Node.js with a clean boundary at `fread/libc` — the semanti
 
 ## The Series
 
-One hundred and thirty posts, one coherent framework applied at every layer from printing presses to parking cars.
+One hundred and thirty-one posts, one coherent framework applied at every layer from printing presses to parking cars.
 
 Posts are drip-fed one per day via GitHub Pages. If you cannot wait — the `_posts/` folder in this repo contains everything. No spoiler warnings. The series is a git repo, not a Netflix show. The external resolver is right there in the URL bar.
 
@@ -153,6 +153,7 @@ Posts are drip-fed one per day via GitHub Pages. If you cannot wait — the `_po
 | 128 | [Swap the Page Manager. Then Measure.](https://rinie.github.io/2026/12/23/swap-the-page-manager-then-measure/) | Dec 23 | Rust has no collector, yet one service idles at 40 MiB or 344 MiB depending on the allocator. Java and .NET let you pick among the runtime's own managers. Nothing leaks in any of them; they differ in what they hold on to. Measure memory after the burst, swap, and measure again. |
 | 129 | [Source Code Will Stay](https://rinie.github.io/2026/12/24/source-code-will-stay/) | Dec 24 | Hodges expects agents to produce executables with no source code. That takes away the diff that shows what changed, the changelog you can check against it, and the way back to the latest working version without losing every later fix. Lines and diffs are the dumb wire between whoever writes and whatever runs. |
 | 130 | [The Character Set Wrote the Grammar: Why ; Ends, _ Joins and { } Came Last](https://rinie.github.io/2026/12/30/the-character-set-wrote-the-grammar/) | Dec 30 | Each punctuation mark got its job from what it could be confused with. The period was a decimal point, so ALGOL took the semicolon; the hyphen was minus, so names got the underscore once ASCII-1967 made one. Braces came last and stayed unsafe under ISO 646 for years. Bourne shell's fi and esac, and CMD's whole-block parsing, are what you get when a closer can't be read on its own. |
+| 131 | [Don't Port the Knot: COBOL to One Big Java Is Still One Big Program](https://rinie.github.io/2027/01/02/dont-port-the-knot/) | Jan 2 | A phone outruns a 2004 database workstation, so old batch jobs are rarely a speed problem. Agents make the rewrite cheap and leave the proof: one COBOL to Java project spent 70 to 80 percent of its time on testing. Port it ugly and identical first, then find the seams decades later and split queries, rules, UI and plumbing, each with its own test. |
 
 Posts publish one per day via Jekyll's scheduled publishing. GitHub Pages publishes each post automatically when its date arrives at midnight UTC (02:00 Netherlands time), triggered by a daily GitHub Actions workflow.
 
